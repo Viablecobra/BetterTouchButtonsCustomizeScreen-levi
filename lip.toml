@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Viablecobra/BetterTouchButtonsCustomizeScreen-levi"
+version = "4.9.0"
+
+[info]
+name = "BetterTouchButtonsCustomizeScreen"
+description = "Makes your Button's Size to Max 500% and Opacity to min 0% By VCX"
+tags = ["utility", "QoL", "hud", "game mechanics", "Viable"]
+logo = "https://raw.githubusercontent.com/Viablecobra/BetterTouchButtonsCustomizeScreen-levi/refs/heads/master/assets/BetterTouchButtonsCustomizeScreen.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/BetterTouchButtonsCustomizeScreen.mcmod"]
